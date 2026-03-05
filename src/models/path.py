@@ -35,4 +35,3 @@ class PathModel:
 
         if not self._path.is_dir():
             raise NotADirectoryError(f'Путь {self._path} не папка')
-

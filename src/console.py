@@ -41,4 +41,3 @@ class ConsoleManager:
             return
 
         self._console.print(message)
-

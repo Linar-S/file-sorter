@@ -25,6 +25,3 @@ FILE_TYPE_EXTENSTIONS_MAPPING: dict[str, tuple[str, ...]] = {
     FileType.SPREADSHEET: ("xls", "xlsx", "xlsm", "ods", "csv"),
     FileType.SOURCE_CODE: ("py", "js", "jsx", "ts", "html", "css")
 }
-
-
-
