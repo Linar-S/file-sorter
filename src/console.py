@@ -2,6 +2,7 @@ from rich import get_console
 from rich.panel import Panel
 from rich.progress import Progress, SpinnerColumn, TextColumn
 
+
 class ConsoleManager:
     def __init__(self, silent: bool) -> None:
         self._console = get_console()
@@ -15,7 +16,7 @@ class ConsoleManager:
             TextColumn("[dim]{task.fields[current_file]}"),
             console=self._console,
             transient=False,
-            refresh_per_second=10
+            refresh_per_second=10,
         )
 
     def show_welcome(self, path: str | None = None) -> None:
@@ -23,7 +24,7 @@ class ConsoleManager:
             Panel.fit(
                 "[bold green] Сортировщик файлов [/bold green] \n\n Утилита для сортировки файлов по типам в папке"
                 + ("\n\n Путь: [bold cyan]" + path + "[/bold cyan]" if path else ""),
-                border_style="green"
+                border_style="green",
             )
         )
 

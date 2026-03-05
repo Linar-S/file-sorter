@@ -11,7 +11,8 @@ class FileType:
     SOURCE_CODE: str = "source_code"
     OTHER: str = "other"
 
-#Словарь (ключ: значение) для перменных класса FileType
+
+# Словарь (ключ: значение) для перменных класса FileType
 
 FILE_TYPE_EXTENSTIONS_MAPPING: dict[str, tuple[str, ...]] = {
     FileType.IMAGE: ("jpg", "jpeg", "png", "gif", "bmp", "svg"),
@@ -23,5 +24,5 @@ FILE_TYPE_EXTENSTIONS_MAPPING: dict[str, tuple[str, ...]] = {
     FileType.TORRENT: ("torrent", "magnet"),
     FileType.PRESENTATION: ("ppt", "pptx", "odp"),
     FileType.SPREADSHEET: ("xls", "xlsx", "xlsm", "ods", "csv"),
-    FileType.SOURCE_CODE: ("py", "js", "jsx", "ts", "html", "css")
+    FileType.SOURCE_CODE: ("py", "js", "jsx", "ts", "html", "css"),
 }
