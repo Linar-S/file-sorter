@@ -11,6 +11,8 @@ class FileType:
     SOURCE_CODE: str = "source_code"
     OTHER: str = "other"
 
+#Словарь (ключ: значение) для перменных класса FileType
+
 FILE_TYPE_EXTENSTIONS_MAPPING: dict[str, tuple[str, ...]] = {
     FileType.IMAGE: ("jpg", "jpeg", "png", "gif", "bmp", "svg"),
     FileType.VIDEO: ("mp4", "avi", "mov", "mkv", "wmv", "mpeg"),
