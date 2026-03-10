@@ -21,7 +21,7 @@ class FileType:
 # Словарь (ключ: значение) для перменных класса FileType
 # Карта типов файлов и списка расширений
 FILE_TYPE_EXTENSTIONS_MAPPING: dict[str, tuple[str, ...]] = {
-    FileType.IMAGE: ("jpg", "jpeg", "png", "gif", "bmp", "svg"),
+    FileType.IMAGE: ("jpg", "jpeg", "png", "gif", "bmp", "svg", "jpif"),
     FileType.VIDEO: ("mp4", "avi", "mov", "mkv", "wmv", "mpeg"),
     FileType.AUDIO: ("mp3", "nav", "flac", "aac", "ogg"),
     FileType.DOCUMENT: ("pdf", "doc", "docx", "txt", "rtf", "odt"),
