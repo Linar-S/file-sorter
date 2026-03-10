@@ -1,4 +1,5 @@
-""" Модуль моделей для работы с путем каталога """
+"""Модуль моделей для работы с путем каталога"""
+
 from pathlib import Path
 from typing import Any, Generator
 
@@ -10,6 +11,7 @@ class PathModel:
     Attributes:
         _path(Path): объект Path с путем каталога
     """
+
     def __init__(self, path: Path, skip_check: bool = False) -> None:
         """
         Инициализация модели пути каталога

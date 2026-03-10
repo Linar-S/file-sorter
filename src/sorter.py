@@ -1,3 +1,4 @@
+# pylint:disable=too-few-public-methods
 """Модуль сортировки файлов"""
 
 import time
@@ -9,19 +10,21 @@ from .console import ConsoleManager
 from .models.file import FileModel
 from .models.path import PathModel
 
-"""Экземпляр консольного приложения"""
+
 console_app: Typer = Typer(help="Консольная утилита для сортировки файлов по типам в папке")
+"""Экземпляр консольного приложения"""
 
-
+# pylint:disable=too-few-public-methods
 class Sorter:
     """Класс сортировки файлов по каталогом
 
-        Attributes:
-            _source(Path): путь к каталогу сортировки
-            _silent(bool): флаг отключения вывода в консоль
-            _console_manager(ConsoleManager): инстанс консольного менеджера
-            _path_model(PathModel): Модель каталога
+    Attributes:
+        _source(Path): путь к каталогу сортировки
+        _silent(bool): флаг отключения вывода в консоль
+        _console_manager(ConsoleManager): инстанс консольного менеджера
+        _path_model(PathModel): Модель каталога
     """
+
     def __init__(self, source: Path, silent: bool) -> None:
 
         self._source: Path = source
@@ -35,8 +38,6 @@ class Sorter:
             raise SystemError() from exc
 
         self._print_start_message()
-
-
 
     def sort(self) -> None:
         """
@@ -74,6 +75,7 @@ class Sorter:
         """
         model: FileModel = FileModel(file, self._source)
         model.move()
+
 
 @console_app.command()
 def sorter(

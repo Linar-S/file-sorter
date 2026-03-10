@@ -1,4 +1,5 @@
 """Модуль консольного менеджера"""
+
 from rich import get_console
 from rich.panel import Panel
 from rich.progress import Progress, SpinnerColumn, TextColumn
@@ -100,7 +101,7 @@ class ConsoleManager:
         Вывод сообщения в консоль
 
         Args:
-            message(str | Panel): сообщение 
+            message(str | Panel): сообщение
         """
         if self._silent:
             return
